@@ -1,0 +1,46 @@
+:root{color-scheme:light;--wine:#702b29;--rose:#a64950;--gold:#bf956a;--ink:#493b37;--muted:#807570}
+*{box-sizing:border-box}
+body{margin:0;background:#fcf3f3;color:var(--wine);font-family:'Jost',sans-serif;-webkit-font-smoothing:antialiased}
+.boutique{container-type:inline-size;position:relative;isolation:isolate;width:100%;max-width:941px;min-height:100svh;margin:0 auto;overflow:hidden;background:#fff9f9 url('assets/blush-satin.png') center top / 100% 100% no-repeat}
+.brand{text-align:center;padding-top:9.9cqw}
+.monogram{display:block;width:29cqw;height:31.5cqw;object-fit:fill;margin:0 auto 1cqw}
+.eyebrow{margin:0;font-family:'Jost',sans-serif;font-size:3cqw;line-height:1.45;text-transform:uppercase;letter-spacing:1.45cqw;padding-left:1.45cqw}
+h1{font-family:'Bodoni Moda',Georgia,serif;font-weight:400;font-style:italic;font-size:14.3cqw;line-height:1.2;letter-spacing:-.8cqw;white-space:nowrap;margin:1.45cqw 0 0;color:var(--rose)}
+h1 span{margin:0 -.45cqw}
+.tagline{display:flex;align-items:center;gap:3.3cqw;width:79%;margin:1cqw auto 0}
+.tagline>span,.section-label>span,.footer-ornament>span{height:1.5px;background:var(--gold);flex:1}
+.tagline p{flex:none;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:500;font-size:4.65cqw;line-height:1.3;margin:0;white-space:nowrap}
+.payment{text-align:center;margin:8.35cqw auto 0;width:81.4%}
+.payment h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:8.25cqw;font-weight:400;line-height:1.12;letter-spacing:-.15cqw;margin:0;white-space:nowrap}
+.payment-note{color:var(--muted);font-size:3.85cqw;line-height:1.5;margin:.5cqw 0 3.9cqw;font-weight:400;letter-spacing:.04cqw}
+a{-webkit-tap-highlight-color:transparent;text-decoration:none}
+.action{transition:transform .2s ease,box-shadow .2s ease,filter .2s ease}
+.action:hover{transform:translateY(-3px);filter:brightness(1.025)}
+.action:active{transform:translateY(0) scale(.99)}
+.action:focus-visible{outline:3px solid var(--wine);outline-offset:6px}
+.pay-button{position:relative;display:flex;align-items:center;justify-content:center;gap:3.6cqw;min-height:12.3cqw;background:linear-gradient(115deg,#b56870 0%,#b25d67 40%,#a75b62 100%);border-radius:3.2cqw;color:#fffaf9;box-shadow:0 1.5cqw 2.2cqw -.5cqw #b7626638;font-size:4.8cqw;font-weight:500;letter-spacing:.02cqw}
+.google-icon{width:7cqw;height:7cqw;border-radius:50%;background:white;display:grid;place-items:center;flex-shrink:0}
+.google-icon svg{width:5.5cqw;height:5.5cqw}
+.pay-arrow{position:absolute;right:5.2cqw;width:4.9cqw;height:4.9cqw}
+.connections{width:85.2%;margin:6.8cqw auto 0}
+.section-label{display:flex;align-items:center;gap:2.6cqw;margin:0 2cqw 4.1cqw}
+.section-label h2{font-family:'Jost',sans-serif;text-transform:uppercase;font-size:2.9cqw;font-weight:400;letter-spacing:.66cqw;line-height:1.5;margin:0;white-space:nowrap}
+.social-card{display:flex;align-items:center;gap:5.7cqw;min-height:14.2cqw;padding:2.3cqw 5.9cqw;background:linear-gradient(120deg,#fffdfde6,#fffdfb94);border:1px solid #ffffff80;border-radius:3.3cqw;box-shadow:0 1.2cqw 1.6cqw -.2cqw #9b625c26;color:var(--ink)}
+.social-card+.social-card{margin-top:3cqw}
+.social-icon{display:block;width:8.3cqw;height:8.3cqw;flex:none;border-radius:2cqw;box-shadow:inset 0 1px 6px #ffffff30}
+.social-icon svg{display:block;width:100%;height:100%}
+.instagram-icon{background:radial-gradient(circle at 28% 105%,#ffdb75 0%,#ffbd42 15%,#fa354e 40%,#df00cd 64%,#7610e8 84%,#3549ed 98%)}
+.whatsapp-icon{background:linear-gradient(135deg,#57e05b,#00bc2a)}
+.social-copy{display:flex;flex-direction:column;min-width:0;gap:.2cqw;line-height:1.25}
+.social-copy strong{font-size:3.95cqw;font-weight:500;white-space:nowrap;letter-spacing:-.06cqw}
+.social-copy>span{font-size:3.35cqw;color:var(--muted);font-weight:400;line-height:1.35}
+.out-arrow{margin-left:auto;flex:none;width:3.8cqw;height:3.8cqw;color:#8b817b}
+footer{text-align:center;padding:3.8cqw 0 6.7cqw}
+.footer-ornament{display:flex;align-items:center;gap:3cqw;width:33%;margin:0 auto .5cqw}
+.footer-ornament img{width:9cqw;height:9cqw;object-fit:contain}
+footer p{font-family:'Cormorant Garamond',Georgia,serif;font-size:3.95cqw;font-style:italic;font-weight:500;line-height:1.4;margin:0}
+.notice{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);width:max-content;max-width:calc(100% - 36px);padding:14px 22px;border:1px solid #e3c9c6;border-radius:16px;background:#fff9f9;color:var(--wine);box-shadow:0 6px 28px #702b2926;font-size:16px;text-align:center;z-index:5}
+[hidden]{display:none!important}
+@media(min-width:942px){body{background:radial-gradient(ellipse at 50% 20%,#fffafa,#f5e4e5)}.boutique{box-shadow:0 0 100px #b77b8412}}
+@media(max-width:480px){.boutique{min-height:100svh}.brand{padding-top:11cqw}.eyebrow{font-size:3.1cqw}.payment{margin-top:9.5cqw}.payment-note{font-size:max(16px,3.85cqw)}.connections{margin-top:8cqw}.section-label h2{font-size:3.05cqw;letter-spacing:.55cqw}.social-card{min-height:15.5cqw;padding:2.6cqw 4.5cqw;gap:4cqw}.social-copy strong{font-size:4.1cqw}.social-copy>span{font-size:3.7cqw}.pay-button{min-height:13.4cqw}footer{padding-bottom:8cqw}footer p{font-size:4.15cqw}}
+@media(prefers-reduced-motion:reduce){.action{transition:none}.action:hover{transform:none}}
