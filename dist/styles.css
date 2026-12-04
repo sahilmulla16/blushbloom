@@ -3,7 +3,7 @@
 body{margin:0;background:#fcf3f3;color:var(--wine);font-family:'Jost',sans-serif;-webkit-font-smoothing:antialiased}
 .boutique{container-type:inline-size;position:relative;isolation:isolate;width:100%;max-width:941px;min-height:100svh;margin:0 auto;overflow:hidden;background:#fff9f9 url('assets/blush-satin.png') center top / 100% 100% no-repeat}
 .brand{text-align:center;padding-top:9.9cqw}
-.monogram{display:block;width:26cqw;height:26cqw;object-fit:cover;border-radius:50%;margin:0 auto 2cqw}
+.monogram{display:block;width:36cqw;height:auto;object-fit:contain;mix-blend-mode:multiply;margin:0 auto 1cqw}
 .eyebrow{margin:0;font-family:'Jost',sans-serif;font-size:3cqw;line-height:1.45;text-transform:uppercase;letter-spacing:1.45cqw;padding-left:1.45cqw}
 h1{font-family:'Bodoni Moda',Georgia,serif;font-weight:400;font-style:italic;font-size:14.3cqw;line-height:1.2;letter-spacing:-.8cqw;white-space:nowrap;margin:1.45cqw 0 0;color:var(--rose)}
 h1 span{margin:0 -.45cqw}
